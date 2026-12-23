@@ -4,9 +4,7 @@ name: build-airvpn-bluetit
 on:
   push:
     branches: [main]
-    paths: ['images/airvpn-bluetit/**', '.github/workflows/build-airvpn-bluetit.yml']
   pull_request:
-    paths: ['images/airvpn-bluetit/**', '.github/workflows/build-airvpn-bluetit.yml']
   workflow_dispatch:
 
 permissions:
