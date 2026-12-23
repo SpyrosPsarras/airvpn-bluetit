@@ -15,7 +15,7 @@ FROM debian:13-slim
 # GITHUB_TOKEN is denied write_package against it - the exact failure in #534,
 # where the workflow had never once published successfully and the fix needed
 # a manual package-settings change.
-LABEL org.opencontainers.image.source=https://github.com/SpyrosPsarras/epaflix
+LABEL org.opencontainers.image.source=https://github.com/SpyrosPsarras/airvpn-bluetit
 
 ARG AIRVPN_SUITE_VERSION=2.2.0
 ARG AIRVPN_SUITE_SHA512=41aef64ed24185862d3e34d09242e9eb396785b20e4468efa72abd0e3d471cb09a642c698317aa401c4bd1ce6d210bb3362bccc88927ea94ed60cdbcf89c89a9
